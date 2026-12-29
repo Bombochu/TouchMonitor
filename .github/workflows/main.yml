@@ -8,19 +8,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
         with:
-          node-version: '22'
+          bun-version: latest
 
       - name: Install web dependencies
-        run: npm install
+        run: bun install
 
       - name: Build web app
-        run: npm run build
+        run: bun run build
 
       - name: Install Capacitor
-        run: npm install @capacitor/core @capacitor/cli @capacitor/android
+        run: bun add @capacitor/core @capacitor/cli @capacitor/android
 
       - name: Create Capacitor config
         run: |
@@ -34,10 +34,10 @@ jobs:
           EOF
 
       - name: Add Android platform
-        run: npx cap add android
+        run: bunx cap add android
 
       - name: Sync Capacitor
-        run: npx cap sync android
+        run: bunx cap sync android
 
       - name: Setup Java
         uses: actions/setup-java@v4
