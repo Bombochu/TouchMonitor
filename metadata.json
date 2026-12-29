@@ -1,0 +1,8 @@
+{
+  "name": "Remix TouchMonitor Studio",
+  "description": "Generador de TouchMonitorService (Android AccessibilityService de solo lectura), simulador de overlay flotante, analizador de HUD para Call of Duty Mobile y configuración verificada para Poco X8 Pro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
